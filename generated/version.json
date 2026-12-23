@@ -1,32 +1,32 @@
 {
  "files": {
   "dist/repo.b64": {
-   "sha": "121ce8e3",
-   "size": 29952
+   "sha": "ed4a2f1d",
+   "size": 29388
   },
   "dist/repo.json": {
-   "sha": "b48be0a1",
-   "size": 38995
+   "sha": "4a4a499f",
+   "size": 38255
   },
   "generated/bigmouth-ok.txt": {
    "sha": "fa04c5bc",
    "size": 70193
   },
   "generated/iptv_cn_domestic.txt": {
-   "sha": "94ea1e4e",
-   "size": 88156
+   "sha": "dbbad8c5",
+   "size": 85773
   },
   "generated/iptv_cn_filtered.txt": {
-   "sha": "e8e0b2fc",
-   "size": 98987
+   "sha": "b47b5f60",
+   "size": 91569
   },
   "generated/parsers.json": {
-   "sha": "0c5374dc",
-   "size": 6135
+   "sha": "11c0fb6f",
+   "size": 6071
   },
   "generated/sources.json": {
-   "sha": "57de8fab",
-   "size": 24115
+   "sha": "d1cb1a25",
+   "size": 24131
   },
   "generated/subs/029b6f9d6db3.json": {
    "sha": "864a40ab",
@@ -77,8 +77,8 @@
    "size": 54375
   },
   "generated/subs/108118ef59e4.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/1082e3e7833b.json": {
    "sha": "2a3eaef5",
@@ -257,8 +257,8 @@
    "size": 88159
   },
   "generated/subs/2a5103369641.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/2a9da8a75c3c.json": {
    "sha": "4f460a8f",
@@ -389,8 +389,8 @@
    "size": 32719
   },
   "generated/subs/4667fe631531.json": {
-   "sha": "28564585",
-   "size": 61327
+   "sha": "54093f82",
+   "size": 60531
   },
   "generated/subs/474d2f532d91.json": {
    "sha": "c1374a4a",
@@ -497,16 +497,16 @@
    "size": 28551
   },
   "generated/subs/608f8bd6bcc8.json": {
-   "sha": "b896ed48",
-   "size": 61175
+   "sha": "82d224a9",
+   "size": 61675
   },
   "generated/subs/61b1e7b9d8ea.json": {
    "sha": "336d072b",
    "size": 80539
   },
   "generated/subs/65588c94e960.json": {
-   "sha": "646c2a73",
-   "size": 49127
+   "sha": "ca36e7f9",
+   "size": 49395
   },
   "generated/subs/659dfc0c46b0.json": {
    "sha": "edbe179a",
@@ -537,8 +537,8 @@
    "size": 25735
   },
   "generated/subs/6a5909d23ead.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/6b4b3302b8e0.json": {
    "sha": "7d0eeb44",
@@ -561,8 +561,8 @@
    "size": 25207
   },
   "generated/subs/70829a57c9f1.json": {
-   "sha": "0c2b8a41",
-   "size": 51659
+   "sha": "86003831",
+   "size": 51707
   },
   "generated/subs/710d7d1c195d.json": {
    "sha": "93dc123b",
@@ -625,11 +625,11 @@
    "size": 48347
   },
   "generated/subs/7b47f6403128.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/7c4c25aaa508.json": {
-   "sha": "74a11e6b",
+   "sha": "9a710801",
    "size": 27967
   },
   "generated/subs/7c8235345af4.json": {
@@ -641,8 +641,8 @@
    "size": 79383
   },
   "generated/subs/7ce9a0c7605c.json": {
-   "sha": "fc8461af",
-   "size": 22719
+   "sha": "e0311f6c",
+   "size": 25043
   },
   "generated/subs/7d1afd7dd321.json": {
    "sha": "24644a0e",
@@ -665,8 +665,8 @@
    "size": 93227
   },
   "generated/subs/80826f240837.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/809c59ab903a.json": {
    "sha": "1ede0189",
@@ -689,8 +689,8 @@
    "size": 105759
   },
   "generated/subs/864708c09e61.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/866e874c21cb.json": {
    "sha": "fec15854",
@@ -717,8 +717,8 @@
    "size": 54375
   },
   "generated/subs/88e041f6b91b.json": {
-   "sha": "01924463",
-   "size": 66075
+   "sha": "a135e39d",
+   "size": 65243
   },
   "generated/subs/8954222fe92f.json": {
    "sha": "1f6f209b",
@@ -837,16 +837,12 @@
    "size": 47367
   },
   "generated/subs/aea064d39881.json": {
-   "sha": "eac55d09",
-   "size": 23091
+   "sha": "45ffa89c",
+   "size": 23071
   },
   "generated/subs/afbda9125ded.json": {
    "sha": "a45a9207",
    "size": 24663
-  },
-  "generated/subs/afe71b7e711a.json": {
-   "sha": "ebaf1940",
-   "size": 24367
   },
   "generated/subs/b0baa7ee68bb.json": {
    "sha": "bb6979cd",
@@ -869,8 +865,8 @@
    "size": 31419
   },
   "generated/subs/b48abe421d1a.json": {
-   "sha": "9f0fd282",
-   "size": 61875
+   "sha": "79fd4b01",
+   "size": 61075
   },
   "generated/subs/b4a50fd38e78.json": {
    "sha": "d56ee143",
@@ -1029,8 +1025,8 @@
    "size": 84743
   },
   "generated/subs/e0c51c43226e.json": {
-   "sha": "e1fed1a6",
-   "size": 12251
+   "sha": "84e676b1",
+   "size": 12419
   },
   "generated/subs/e0f583c462ce.json": {
    "sha": "b1c8b2b8",
@@ -1077,8 +1073,8 @@
    "size": 21755
   },
   "generated/subs/f01b75eaea81.json": {
-   "sha": "1d3efd28",
-   "size": 48335
+   "sha": "97bb5441",
+   "size": 47531
   },
   "generated/subs/f1472c7f9e17.json": {
    "sha": "d6e749f4",
@@ -1097,8 +1093,8 @@
    "size": 69111
   },
   "generated/subs/f697c422f003.json": {
-   "sha": "31ee9925",
-   "size": 89911
+   "sha": "16323c97",
+   "size": 91247
   },
   "generated/subs/f74a73dbec12.json": {
    "sha": "26001edd",
@@ -1133,13 +1129,13 @@
    "size": 419
   },
   "generated/subs_bundle.json": {
-   "sha": "44167d43",
-   "size": 6855863
+   "sha": "2944ab2e",
+   "size": 6188043
   },
   "generated/to4kacc-config.json": {
    "sha": "be1448be",
    "size": 6591
   }
  },
- "version": "d0f1e2cb"
+ "version": "15dfede1"
 }
