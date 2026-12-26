@@ -1,32 +1,32 @@
 {
  "files": {
   "dist/repo.b64": {
-   "sha": "69800bcc",
-   "size": 29832
+   "sha": "92a807b5",
+   "size": 30592
   },
   "dist/repo.json": {
-   "sha": "dfca74c9",
-   "size": 38843
+   "sha": "df2d6180",
+   "size": 39843
   },
   "generated/bigmouth-ok.txt": {
    "sha": "fa04c5bc",
    "size": 70193
   },
   "generated/iptv_cn_domestic.txt": {
-   "sha": "cb064a96",
-   "size": 85174
+   "sha": "435b953c",
+   "size": 79323
   },
   "generated/iptv_cn_filtered.txt": {
-   "sha": "66670f90",
-   "size": 95986
+   "sha": "0bbfdecb",
+   "size": 99249
   },
   "generated/parsers.json": {
-   "sha": "82910388",
-   "size": 6079
+   "sha": "e945239f",
+   "size": 4643
   },
   "generated/sources.json": {
-   "sha": "27042e50",
-   "size": 24143
+   "sha": "49e49c9a",
+   "size": 23295
   },
   "generated/subs/029b6f9d6db3.json": {
    "sha": "864a40ab",
@@ -109,8 +109,8 @@
    "size": 24399
   },
   "generated/subs/13311e583612.json": {
-   "sha": "65ffb45c",
-   "size": 19491
+   "sha": "f8a3d1cc",
+   "size": 19531
   },
   "generated/subs/1338e5875058.json": {
    "sha": "11073698",
@@ -145,8 +145,8 @@
    "size": 23835
   },
   "generated/subs/186d647e6f93.json": {
-   "sha": "b1b73307",
-   "size": 28551
+   "sha": "181601db",
+   "size": 29951
   },
   "generated/subs/199baa503e6b.json": {
    "sha": "928d7964",
@@ -285,8 +285,8 @@
    "size": 47339
   },
   "generated/subs/2ec885d8d3ed.json": {
-   "sha": "0d45bc05",
-   "size": 1271
+   "sha": "4996df95",
+   "size": 1151
   },
   "generated/subs/2ed2460da5a6.json": {
    "sha": "9f2a55fd",
@@ -321,8 +321,8 @@
    "size": 47339
   },
   "generated/subs/355df88bcad3.json": {
-   "sha": "5061a48e",
-   "size": 23071
+   "sha": "db15b470",
+   "size": 23111
   },
   "generated/subs/35ea43f2921b.json": {
    "sha": "a588fe88",
@@ -353,8 +353,8 @@
    "size": 25779
   },
   "generated/subs/3cf497015dbb.json": {
-   "sha": "bf8ecf65",
-   "size": 1483
+   "sha": "1dda7cf0",
+   "size": 1375
   },
   "generated/subs/3d7bbb5e937c.json": {
    "sha": "b5304fb3",
@@ -389,8 +389,8 @@
    "size": 32719
   },
   "generated/subs/4667fe631531.json": {
-   "sha": "73411b4b",
-   "size": 61231
+   "sha": "4810694e",
+   "size": 61239
   },
   "generated/subs/474d2f532d91.json": {
    "sha": "c1374a4a",
@@ -445,8 +445,8 @@
    "size": 17071
   },
   "generated/subs/53e889f9ec87.json": {
-   "sha": "b362e55f",
-   "size": 46987
+   "sha": "470da120",
+   "size": 47643
   },
   "generated/subs/54a037811cba.json": {
    "sha": "2336c1c4",
@@ -485,28 +485,28 @@
    "size": 31963
   },
   "generated/subs/5ebd69bc3c19.json": {
-   "sha": "bf8ecf65",
-   "size": 1483
+   "sha": "1dda7cf0",
+   "size": 1375
   },
   "generated/subs/5f8c35dc9e6d.json": {
-   "sha": "b1b73307",
-   "size": 28551
+   "sha": "181601db",
+   "size": 29951
   },
   "generated/subs/6011b35d024f.json": {
-   "sha": "b1b73307",
-   "size": 28551
+   "sha": "181601db",
+   "size": 29951
   },
   "generated/subs/608f8bd6bcc8.json": {
-   "sha": "ec4674a1",
-   "size": 62183
+   "sha": "5f98d85d",
+   "size": 62931
   },
   "generated/subs/61b1e7b9d8ea.json": {
    "sha": "336d072b",
    "size": 80539
   },
   "generated/subs/65588c94e960.json": {
-   "sha": "6dcf0185",
-   "size": 49895
+   "sha": "2673cd99",
+   "size": 50143
   },
   "generated/subs/659dfc0c46b0.json": {
    "sha": "edbe179a",
@@ -521,8 +521,8 @@
    "size": 61143
   },
   "generated/subs/67bb0309a730.json": {
-   "sha": "6b46cc98",
-   "size": 28579
+   "sha": "b21f0e07",
+   "size": 29979
   },
   "generated/subs/685ff308a64f.json": {
    "sha": "323f29a3",
@@ -561,8 +561,8 @@
    "size": 25207
   },
   "generated/subs/70829a57c9f1.json": {
-   "sha": "ddb88428",
-   "size": 52447
+   "sha": "83247ea3",
+   "size": 52623
   },
   "generated/subs/710d7d1c195d.json": {
    "sha": "93dc123b",
@@ -629,7 +629,7 @@
    "size": 23111
   },
   "generated/subs/7c4c25aaa508.json": {
-   "sha": "cb172dfe",
+   "sha": "54b70c22",
    "size": 27967
   },
   "generated/subs/7c8235345af4.json": {
@@ -844,6 +844,10 @@
    "sha": "a45a9207",
    "size": 24663
   },
+  "generated/subs/afe71b7e711a.json": {
+   "sha": "89c57f3d",
+   "size": 22331
+  },
   "generated/subs/b0baa7ee68bb.json": {
    "sha": "bb6979cd",
    "size": 17603
@@ -865,8 +869,8 @@
    "size": 31419
   },
   "generated/subs/b48abe421d1a.json": {
-   "sha": "813d26f9",
-   "size": 61783
+   "sha": "c5956e9f",
+   "size": 61791
   },
   "generated/subs/b4a50fd38e78.json": {
    "sha": "d56ee143",
@@ -877,12 +881,12 @@
    "size": 39731
   },
   "generated/subs/baf4e45af9e1.json": {
-   "sha": "31c1a8e8",
+   "sha": "33960a1b",
    "size": 26547
   },
   "generated/subs/bbab4ac88c18.json": {
-   "sha": "bf8ecf65",
-   "size": 1483
+   "sha": "1dda7cf0",
+   "size": 1375
   },
   "generated/subs/bbead3cb3f7e.json": {
    "sha": "e9b00a3f",
@@ -917,12 +921,16 @@
    "size": 79463
   },
   "generated/subs/c235f5a03e9e.json": {
-   "sha": "8da96368",
-   "size": 743
+   "sha": "62b2e286",
+   "size": 627
   },
   "generated/subs/c390b97ffb40.json": {
    "sha": "1b290e4c",
    "size": 15259
+  },
+  "generated/subs/c44c7cbd5bee.json": {
+   "sha": "89c57f3d",
+   "size": 22331
   },
   "generated/subs/c50654b180d5.json": {
    "sha": "928d7964",
@@ -1065,7 +1073,7 @@
    "size": 30951
   },
   "generated/subs/eb7cda9c49cc.json": {
-   "sha": "55aaa2b1",
+   "sha": "a3bc74a4",
    "size": 34127
   },
   "generated/subs/ec160f38448e.json": {
@@ -1073,7 +1081,7 @@
    "size": 21755
   },
   "generated/subs/f01b75eaea81.json": {
-   "sha": "02cdc393",
+   "sha": "9401dc37",
    "size": 48247
   },
   "generated/subs/f1472c7f9e17.json": {
@@ -1093,8 +1101,8 @@
    "size": 69111
   },
   "generated/subs/f697c422f003.json": {
-   "sha": "e3fa4176",
-   "size": 92283
+   "sha": "a6aecc4e",
+   "size": 92627
   },
   "generated/subs/f74a73dbec12.json": {
    "sha": "26001edd",
@@ -1129,13 +1137,13 @@
    "size": 287
   },
   "generated/subs_bundle.json": {
-   "sha": "f820f53d",
-   "size": 6128371
+   "sha": "6e750e33",
+   "size": 6810271
   },
   "generated/to4kacc-config.json": {
    "sha": "be1448be",
    "size": 6591
   }
  },
- "version": "c038302e"
+ "version": "ac013422"
 }
