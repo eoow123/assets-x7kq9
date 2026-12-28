@@ -1,12 +1,12 @@
 {
  "files": {
   "dist/repo.b64": {
-   "sha": "b3800d18",
-   "size": 8440
+   "sha": "37f21a19",
+   "size": 12128
   },
   "dist/repo.json": {
-   "sha": "b8101520",
-   "size": 10991
+   "sha": "5d1a806e",
+   "size": 15831
   },
   "generated/bigmouth-ok.txt": {
    "sha": "fa04c5bc",
@@ -17,16 +17,16 @@
    "size": 86437
   },
   "generated/iptv_cn_filtered.txt": {
-   "sha": "8933285a",
+   "sha": "be7b98b5",
    "size": 94590
   },
   "generated/parsers.json": {
-   "sha": "11e47fdf",
-   "size": 6583
+   "sha": "b0ae1a97",
+   "size": 5615
   },
   "generated/sources.json": {
-   "sha": "034d5be0",
-   "size": 24227
+   "sha": "98597560",
+   "size": 24195
   },
   "generated/subs/029b6f9d6db3.json": {
    "sha": "864a40ab",
@@ -561,8 +561,8 @@
    "size": 25207
   },
   "generated/subs/70829a57c9f1.json": {
-   "sha": "d306b3cd",
-   "size": 52143
+   "sha": "5789708c",
+   "size": 52419
   },
   "generated/subs/710d7d1c195d.json": {
    "sha": "93dc123b",
@@ -629,7 +629,7 @@
    "size": 23111
   },
   "generated/subs/7c4c25aaa508.json": {
-   "sha": "4675739f",
+   "sha": "81b84854",
    "size": 27967
   },
   "generated/subs/7c8235345af4.json": {
@@ -1137,13 +1137,13 @@
    "size": 419
   },
   "generated/subs_bundle.json": {
-   "sha": "6d516766",
-   "size": 3507591
+   "sha": "0b246c7d",
+   "size": 3345843
   },
   "generated/to4kacc-config.json": {
    "sha": "be1448be",
    "size": 6591
   }
  },
- "version": "e301b7d7"
+ "version": "ade9efd8"
 }
