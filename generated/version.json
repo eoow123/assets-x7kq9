@@ -1,12 +1,12 @@
 {
  "files": {
   "dist/repo.b64": {
-   "sha": "ba71f66c",
-   "size": 4728
+   "sha": "e02c5697",
+   "size": 10260
   },
   "dist/repo.json": {
-   "sha": "f035f9c3",
-   "size": 6139
+   "sha": "3e9bcfd0",
+   "size": 13343
   },
   "generated/bigmouth-ok.txt": {
    "sha": "fa04c5bc",
@@ -17,16 +17,16 @@
    "size": 86437
   },
   "generated/iptv_cn_filtered.txt": {
-   "sha": "b1209dfa",
-   "size": 95972
+   "sha": "069026e0",
+   "size": 94838
   },
   "generated/parsers.json": {
-   "sha": "3adb3bc8",
-   "size": 6191
+   "sha": "e85f0772",
+   "size": 6583
   },
   "generated/sources.json": {
-   "sha": "6fbea3b4",
-   "size": 24171
+   "sha": "beb7f7c9",
+   "size": 24179
   },
   "generated/subs/029b6f9d6db3.json": {
    "sha": "864a40ab",
@@ -73,8 +73,8 @@
    "size": 55443
   },
   "generated/subs/0f2192553daf.json": {
-   "sha": "e80513f5",
-   "size": 54743
+   "sha": "5bda9c05",
+   "size": 55443
   },
   "generated/subs/108118ef59e4.json": {
    "sha": "515fd311",
@@ -285,8 +285,8 @@
    "size": 46919
   },
   "generated/subs/2ec885d8d3ed.json": {
-   "sha": "4996df95",
-   "size": 1151
+   "sha": "0d45bc05",
+   "size": 1271
   },
   "generated/subs/2ed2460da5a6.json": {
    "sha": "9f2a55fd",
@@ -489,12 +489,12 @@
    "size": 1483
   },
   "generated/subs/5f8c35dc9e6d.json": {
-   "sha": "181601db",
-   "size": 29951
+   "sha": "af3b2a66",
+   "size": 31619
   },
   "generated/subs/6011b35d024f.json": {
-   "sha": "181601db",
-   "size": 29951
+   "sha": "af3b2a66",
+   "size": 31619
   },
   "generated/subs/608f8bd6bcc8.json": {
    "sha": "3ba31e12",
@@ -629,7 +629,7 @@
    "size": 23111
   },
   "generated/subs/7c4c25aaa508.json": {
-   "sha": "b684b548",
+   "sha": "1bc470e2",
    "size": 27967
   },
   "generated/subs/7c8235345af4.json": {
@@ -1105,8 +1105,8 @@
    "size": 92487
   },
   "generated/subs/f74a73dbec12.json": {
-   "sha": "26001edd",
-   "size": 359
+   "sha": "f01e141f",
+   "size": 251
   },
   "generated/subs/f95fb254ad82.json": {
    "sha": "2198df42",
@@ -1133,17 +1133,17 @@
    "size": 112571
   },
   "generated/subs/ffdace5b3c73.json": {
-   "sha": "7bf73339",
-   "size": 287
+   "sha": "c655cc7f",
+   "size": 419
   },
   "generated/subs_bundle.json": {
-   "sha": "d2c93b67",
-   "size": 2704795
+   "sha": "94bfdcb5",
+   "size": 3344915
   },
   "generated/to4kacc-config.json": {
    "sha": "be1448be",
    "size": 6591
   }
  },
- "version": "34939742"
+ "version": "bb2111c7"
 }
