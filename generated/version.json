@@ -1,12 +1,12 @@
 {
  "files": {
   "dist/repo.b64": {
-   "sha": "e02c5697",
-   "size": 10260
+   "sha": "b3800d18",
+   "size": 8440
   },
   "dist/repo.json": {
-   "sha": "3e9bcfd0",
-   "size": 13343
+   "sha": "b8101520",
+   "size": 10991
   },
   "generated/bigmouth-ok.txt": {
    "sha": "fa04c5bc",
@@ -17,16 +17,16 @@
    "size": 86437
   },
   "generated/iptv_cn_filtered.txt": {
-   "sha": "069026e0",
-   "size": 94838
+   "sha": "8933285a",
+   "size": 94590
   },
   "generated/parsers.json": {
-   "sha": "e85f0772",
+   "sha": "11e47fdf",
    "size": 6583
   },
   "generated/sources.json": {
-   "sha": "beb7f7c9",
-   "size": 24179
+   "sha": "034d5be0",
+   "size": 24227
   },
   "generated/subs/029b6f9d6db3.json": {
    "sha": "864a40ab",
@@ -41,8 +41,8 @@
    "size": 84151
   },
   "generated/subs/07df7bf5289c.json": {
-   "sha": "53ec201a",
-   "size": 35671
+   "sha": "7ca92950",
+   "size": 35667
   },
   "generated/subs/0976757958dd.json": {
    "sha": "e17aeec8",
@@ -173,8 +173,8 @@
    "size": 57059
   },
   "generated/subs/1c3d7fcb4e79.json": {
-   "sha": "11073698",
-   "size": 35643
+   "sha": "8d878dc9",
+   "size": 35639
   },
   "generated/subs/1d2eee5b4c8f.json": {
    "sha": "69cabeae",
@@ -433,8 +433,8 @@
    "size": 42939
   },
   "generated/subs/51edee564354.json": {
-   "sha": "e80513f5",
-   "size": 54743
+   "sha": "5bda9c05",
+   "size": 55443
   },
   "generated/subs/520b94bcf1ef.json": {
    "sha": "2dc94bf6",
@@ -629,7 +629,7 @@
    "size": 23111
   },
   "generated/subs/7c4c25aaa508.json": {
-   "sha": "1bc470e2",
+   "sha": "4675739f",
    "size": 27967
   },
   "generated/subs/7c8235345af4.json": {
@@ -797,8 +797,8 @@
    "size": 28343
   },
   "generated/subs/a47397e2e811.json": {
-   "sha": "53ec201a",
-   "size": 35671
+   "sha": "7ca92950",
+   "size": 35667
   },
   "generated/subs/a60e65920ea9.json": {
    "sha": "d53caf53",
@@ -1137,13 +1137,13 @@
    "size": 419
   },
   "generated/subs_bundle.json": {
-   "sha": "94bfdcb5",
-   "size": 3344915
+   "sha": "6d516766",
+   "size": 3507591
   },
   "generated/to4kacc-config.json": {
    "sha": "be1448be",
    "size": 6591
   }
  },
- "version": "bb2111c7"
+ "version": "e301b7d7"
 }
