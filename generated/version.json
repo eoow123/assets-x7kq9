@@ -1,11 +1,11 @@
 {
  "files": {
   "dist/repo.b64": {
-   "sha": "29b0b226",
+   "sha": "1e857752",
    "size": 11880
   },
   "dist/repo.json": {
-   "sha": "68859b04",
+   "sha": "8ab59ddf",
    "size": 15507
   },
   "generated/bigmouth-ok.txt": {
@@ -13,20 +13,20 @@
    "size": 70193
   },
   "generated/iptv_cn_domestic.txt": {
-   "sha": "681c70eb",
-   "size": 86171
+   "sha": "3ad7bd95",
+   "size": 90599
   },
   "generated/iptv_cn_filtered.txt": {
-   "sha": "f91cacf1",
-   "size": 99606
+   "sha": "bdcf2cd5",
+   "size": 94297
   },
   "generated/parsers.json": {
-   "sha": "c3710988",
-   "size": 6531
+   "sha": "05d1e741",
+   "size": 7043
   },
   "generated/sources.json": {
-   "sha": "e1815b39",
-   "size": 24175
+   "sha": "6c155979",
+   "size": 23627
   },
   "generated/subs/029b6f9d6db3.json": {
    "sha": "864a40ab",
@@ -445,8 +445,8 @@
    "size": 17071
   },
   "generated/subs/53e889f9ec87.json": {
-   "sha": "3379f912",
-   "size": 47295
+   "sha": "4301055a",
+   "size": 47567
   },
   "generated/subs/54a037811cba.json": {
    "sha": "2336c1c4",
@@ -505,8 +505,8 @@
    "size": 80539
   },
   "generated/subs/65588c94e960.json": {
-   "sha": "8254d71e",
-   "size": 50335
+   "sha": "32aec32a",
+   "size": 50555
   },
   "generated/subs/659dfc0c46b0.json": {
    "sha": "edbe179a",
@@ -629,7 +629,7 @@
    "size": 23111
   },
   "generated/subs/7c4c25aaa508.json": {
-   "sha": "adfa40f2",
+   "sha": "298cfbdd",
    "size": 27967
   },
   "generated/subs/7c8235345af4.json": {
@@ -641,8 +641,8 @@
    "size": 79383
   },
   "generated/subs/7ce9a0c7605c.json": {
-   "sha": "e0311f6c",
-   "size": 25043
+   "sha": "fb35657c",
+   "size": 17895
   },
   "generated/subs/7d1afd7dd321.json": {
    "sha": "24644a0e",
@@ -1101,8 +1101,8 @@
    "size": 69111
   },
   "generated/subs/f697c422f003.json": {
-   "sha": "4a40c9a4",
-   "size": 92487
+   "sha": "306b6960",
+   "size": 92111
   },
   "generated/subs/f74a73dbec12.json": {
    "sha": "f01e141f",
@@ -1137,13 +1137,13 @@
    "size": 419
   },
   "generated/subs_bundle.json": {
-   "sha": "eff8fc45",
-   "size": 3311263
+   "sha": "b7e2dab7",
+   "size": 3325263
   },
   "generated/to4kacc-config.json": {
    "sha": "be1448be",
    "size": 6591
   }
  },
- "version": "5097733d"
+ "version": "0bacc828"
 }
